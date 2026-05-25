@@ -1,0 +1,9 @@
+S002,Bamboo,2023-02-10,wilted
+S005,Jati,2023-04-01,wilted
+S008,Moringa,2023-05-15,wilted
+S011,Ketapang,2023-06-15,wilted
+S014,Durian,2023-07-05,wilted
+S018,Tamarind,2023-08-05,wilted
+S021,Jati,2023-09-01,wilted
+S025,Gelam,2023-10-01,wilted
+S029,Meranti,2023-11-01,wilted
